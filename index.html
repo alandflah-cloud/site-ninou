@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pour ma Ninou d'amour 💝</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-elements">
+        <div class="heart">❤️</div>
+        <div class="bear">🧸</div>
+        <div class="heart">💝</div>
+        <div class="bear">🐻</div>
+        <div class="heart">💖</div>
+    </div>
+
+    <div class="container">
+        <h1>Léonie mon amoureuse,</h1>
+        
+        <div class="question-section" id="question1">
+            <h2>Est ce que tu m'aimes</h2>
+            <button class="cute-btn" onclick="showNextQuestion(2)">Oui</button>
+            <button class="cute-btn" onclick="moveButton(this)">Non</button>
+            <div class="secret-answer">
+                <button class="cute-btn special" onclick="showNextQuestion(2)">
+                    Je ne t'aime pas, je t'adore ❤️
+                </button>
+            </div>
+        </div>
+
+        <div class="question-section hidden" id="question2">
+            <h2>Combien tu m'aimes ?</h2>
+            <div class="love-meter">
+                <input type="range" min="0" max="10000" value="100" class="slider" id="loveMeter">
+                <p>(<span id="loveValue">100</span>%) <span id="extraLove" class="hidden"> WOW, moi aussi je t'adore 🥰🚀💝</span></p>
+            </div>
+            <button class="cute-btn" onclick="showNextQuestion(3)">❤️</button>
+        </div>
+
+        <div class="question-section hidden" id="question3">
+            <h2> Veux tu etre ma Valentine le 14 Fevrier 2026 ? 🌹</h2>
+            <button class="cute-btn final-yes" onclick="celebrate()">Oui</button>
+            <button class="cute-btn" onclick="moveButton(this)">Non</button>
+        </div>
+
+        <div class="celebration hidden" id="celebration">
+            <h2>J'ai tellement de chances de t'avoir à mes cotes ! 🎉💝💖💝💓</h2>
+            <p class="celebration-text">Il faut absolument qu’on se voie dans les prochains jours pour partager une magnifique soirée tous les deux. Tu me manques, et je t’aime tellement mon petit cœur. 🎁💖🤗💝💋❤️💕</p>
+            <div class="hearts-explosion">🍆 🍆🍆💖💝💓💖💝💓💖💝💓💖💝💓💖💝💓💕💘💞 💖💝💓💖💝💓💖💝💖💝💓💕💘💞</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
+         
